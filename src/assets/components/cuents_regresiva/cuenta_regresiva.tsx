@@ -1,7 +1,12 @@
 import { useEffect, useState } from "react";
 import "./cuenta_regresiva.css";
 
-function getTimeLeft(targetDate) {
+type countdowntypes = {
+    targetDate: string,
+    label: string, 
+    finishedMessage: string
+}
+function getTimeLeft(targetDate:string) {
     const target = new Date(targetDate).getTime();
     const now = Date.now();
     const diff = target - now;
@@ -34,7 +39,7 @@ export default function Countdown({
     targetDate,
     label = "Falta muy poco",
     finishedMessage = "¡Llegó el momento de celebrar!",
-}) {
+}:countdowntypes) {
     const [timeLeft, setTimeLeft] = useState(() => getTimeLeft(targetDate));
 
     useEffect(() => {

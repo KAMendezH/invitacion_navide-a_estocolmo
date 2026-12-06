@@ -2,7 +2,6 @@
 import './timeline__section.css';
 
 // COMPONENTS
-import Division from '../division/division';
 import ActivityCard from '../activity_card/activity_card';
 // ICONS
 import { CiClock2 } from "react-icons/ci";

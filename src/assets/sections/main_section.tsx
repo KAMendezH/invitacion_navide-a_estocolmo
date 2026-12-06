@@ -1,7 +1,6 @@
 // CSS
 import './main_section.css';
 // COMPONENTS
-import SectionEmpty from "../components/section__empty/section__empty";
 import TimelineSection from '../components/timeline__section/timeline__section';
 import LastImage from './last_image/last_image';
 import Info from './info/info';
