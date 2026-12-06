@@ -10,7 +10,7 @@ import nieve from '../../../public/nieve.svg';
 
 export default function MainSection() {
     return (
-        <section style={{margin:"0 auto"}}>
+        <section style={{width: "100%"}}>
             <SectionEmpty />
             <div className="MainSection__content">
                 <img src={nieve} className='MainSection__img' />
