@@ -4,8 +4,8 @@
     background-image: url(/public/iloveimg-compressed/banner_navideño.jpeg);
     background-size: cover;
     background-repeat: no-repeat;
-    /* overflow-y: auto; */
-    position: sticky;
+    overflow-y: auto;
+    position: fixed;
     top: 0;
     bottom: 0;
     &::after {

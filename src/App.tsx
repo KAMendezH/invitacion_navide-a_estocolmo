@@ -14,7 +14,7 @@ import Division from './assets/components/division/division';
 
 const App = () => {
   return (
-    <div style={{overflowY: "auto", minHeight: "100vh", width: "100%", maxWidth: "330px", margin: "0 auto", position:"relative"}}>
+    <div style={{minHeight: "100vh", width: "100%", maxWidth: "330px", margin: "0 auto", position:"relative"}}>
       <section className="banner">
         {/* header */}
         <header className='banner__header'>
