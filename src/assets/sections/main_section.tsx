@@ -4,13 +4,14 @@ import './main_section.css';
 import TimelineSection from '../components/timeline__section/timeline__section';
 import LastImage from './last_image/last_image';
 import Info from './info/info';
+import SectionEmpty from '../components/section__empty/section__empty';
 // IMGS
 import nieve from '../../../public/nieve.svg';
 
 export default function MainSection() {
     return (
         <section style={{margin:"0 auto"}}>
-            {/* <SectionEmpty /> */}
+            <SectionEmpty />
             <div className="MainSection__content">
                 <img src={nieve} className='MainSection__img' />
 
