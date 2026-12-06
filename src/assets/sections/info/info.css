@@ -1,0 +1,27 @@
+.info {
+    margin-top: 2rem;
+    padding: 0 5px;
+}
+
+.info__section div {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.info__section div span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 3px;
+    color: var(--gold);
+    border: solid 1px var(--gold);
+    box-shadow: 0 0 5px var(--gold);
+}
+
+.info__section div p {
+    color: var(--white-text);
+}

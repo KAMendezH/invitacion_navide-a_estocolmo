@@ -1,0 +1,91 @@
+.activity-card {
+    /* Azul un poco más claro que #011627 con ligera transparencia */
+    background: linear-gradient(145deg, rgba(10, 38, 64, 0.75), rgba(4, 26, 46, 0.9));
+    backdrop-filter: blur(6px);
+    min-height: 127px;
+    width: 100%;
+    
+    /* Borde sutil azulado y acento principal dorado a la izquierda */
+    border: 1px solid rgba(235, 166, 39, 0.2);
+    border-left: 4px solid #eba627;
+    border-radius: 12px;
+    
+    padding: 1.15rem 1.25rem;
+    color: #e2e8f0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.activity-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(235, 166, 39, 0.55);
+}
+
+/* Cabecera: Ícono + Título a la izquierda, Hora a la derecha */
+.activity-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.65rem;
+}
+
+.activity-card__title-group {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+/* Contenedor circular sutil para el ícono */
+.activity-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background-color: rgba(235, 166, 39, 0.14);
+    color: #eba627;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.activity-card__title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #f8fafc;
+    letter-spacing: 0.3px;
+}
+
+/* Etiqueta (Badge) de la hora */
+.activity-card__time {
+    background-color: rgba(235, 166, 39, 0.12);
+    color: #eba627;
+    border: 1px solid rgba(235, 166, 39, 0.35);
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Descripción */
+.activity-card__description {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #cbd5e1;
+    padding-left: calc(34px + 0.65rem); /* Alinea el texto justo debajo del título, respetando el ancho del ícono */
+}
+
+/* Ajuste responsivo para pantallas muy angostas */
+@media (max-width: 380px) {
+    .activity-card__header {
+        flex-wrap: wrap;
+    }
+    .activity-card__description {
+        padding-left: 0;
+        margin-top: 0.5rem;
+    }
+}

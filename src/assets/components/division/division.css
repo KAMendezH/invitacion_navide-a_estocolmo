@@ -1,0 +1,20 @@
+.division {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    padding: 0 5px;
+}
+
+
+.division__space {
+    height: 1px;
+    width: 100%;
+    background-color: var(--gold);
+    box-shadow: 0 0 5px #000, 0 0 10px #000;
+}
+
+.division__space__icon {
+    color: var(--gold);
+    filter: drop-shadow(0 0 5px #000);
+}

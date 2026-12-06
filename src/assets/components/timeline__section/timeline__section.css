@@ -1,0 +1,20 @@
+.timelineSection {
+    margin-top: 2rem;
+    padding: 0 5px;
+}
+
+
+
+.timelineSection h1 {
+    color: var(--white-text);
+    margin-bottom: 1.3rem;
+}
+
+
+/* CADS CONTAINER */
+.timeline__cards__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
